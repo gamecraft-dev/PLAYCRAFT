@@ -16,7 +16,7 @@
   .summary { background: #f6f8fa; border-left: 3px solid #0969da; padding: 14px 18px; margin: 26px 0; border-radius: 0 6px 6px 0; }
   ul { padding-left: 22px; }
   li { margin-bottom: 6px; }
-  a { color: #0969da; }
+  a { color: #0969da; overflow-wrap: anywhere; }
   code { background: #f6f8fa; padding: 1px 6px; border-radius: 4px; font-size: 0.92em; }
   footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid #d1d9e0; color: #656d76; font-size: 0.88em; }
   @media (prefers-color-scheme: dark) {
@@ -25,6 +25,7 @@
     code { background: #161b22; }
     a { color: #4493f8; }
     footer { border-top-color: #30363d; color: #8b949e; }
+    .meta { color: #8b949e; }
   }
 </style>
 </head>
@@ -33,12 +34,12 @@
 <h1>Privacy Policy</h1>
 <p class="meta">PLAYCRAFT<br>
 Effective date: 2 September 2026<br>
-Last updated: 22 November 2026</p>
+Last updated: 25 December 2026</p>
 
 <p>This Privacy Policy explains how PLAYCRAFT ("PLAYCRAFT", "we", "us") handles information in connection with the mobile games we publish on Google Play (each, a "Game"). Please read it before installing or playing.</p>
 
 <div class="summary">
-<strong>The short version:</strong> we never ask for your name, email address or any other contact details. Our Games have no accounts and no sign-in, and your progress is saved only on your device. The Games show ads through Google AdMob, which also brings in ads from Unity Ads and Liftoff Monetize, and some Games use Google Analytics for Firebase to see how many people play and how the Games are used. These services collect device and usage data, described in Sections 2 and 4.
+<strong>The short version:</strong> we never ask for your name, email address or any other contact details. Our Games have no accounts and no sign-in, and your progress is saved only on your device. The Games show ads through Google AdMob, which also brings in ads from Unity Ads and Liftoff Monetize, and some Games use Google Analytics for Firebase to see how many people play and how the Games are used. Some Games also offer optional in-app purchases, which are paid through Google Play, so we never see your payment details. These services collect device, usage and purchase data, described in Sections 2, 4 and 5.
 </div>
 
 <h2>1. Games covered by this policy</h2>
@@ -57,17 +58,17 @@ Last updated: 22 November 2026</p>
   <li><strong>Identifiers:</strong> a random app-instance ID created when the Game is first opened, and your Android Advertising ID where your device settings allow it</li>
   <li><strong>Device information</strong> such as model, operating system version, language, country and screen size</li>
   <li><strong>Approximate location</strong> at country or city level, derived from your IP address (Google Analytics does not log or store the IP address itself)</li>
-  <li><strong>App usage:</strong> when the Game was first opened, play sessions and how long they last, and in some Games events such as a game started or finished or an ad shown</li>
+  <li><strong>App usage:</strong> when the Game was first opened, play sessions and how long they last, and in some Games events such as a game started or finished, an ad shown or a purchase made</li>
 </ul>
 <p>We see this information only as reports in the Firebase and Google Analytics consoles, for example how many people played, for how long and how many came back. It is not linked to your name or contact details. Google's description of how Firebase handles data is here: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
-<p>Beyond Google Analytics for Firebase and the advertising services named in Section 4, our Games include no other third-party software that collects data: no crash reporting, attribution, tracking or social media SDKs.</p>
+<p>Beyond Google Analytics for Firebase, the advertising services named in Section 4 and the purchase services named in Section 5, our Games include no other third-party software that collects data: no crash reporting, attribution, tracking or social media SDKs.</p>
 
 <h2>3. Information stored on your device</h2>
 <p>Our Games save a small amount of data locally on your device so the Game works as expected between sessions. This typically includes your scores, levels or progress, in-game coins and boosters, and sound and settings preferences.</p>
 <p>This data never leaves your device and is not visible to us. Uninstalling the Game removes it, and some Games also let you erase it from their settings.</p>
 
 <h2>4. Information collected by our advertising partners</h2>
-<p>Our Games are free and are funded by advertising. Ads are served by Google AdMob, which fills some ad requests from two other ad networks through AdMob mediation. These are the only advertising services in our Games, and not every Game uses all of them:</p>
+<p>Our Games are free to download and are funded by advertising, and some of them also by optional in-app purchases (see Section 5). Ads are served by Google AdMob, which fills some ad requests from two other ad networks through AdMob mediation. These are the only advertising services in our Games, and not every Game uses all of them:</p>
 <ul>
   <li><strong>Google AdMob</strong> — Google Ireland Limited / Google LLC</li>
   <li><strong>Unity Ads</strong> — Unity Technologies, served through AdMob mediation</li>
@@ -91,30 +92,48 @@ Last updated: 22 November 2026</p>
   <li>Liftoff Privacy Policy — <a href="https://liftoff.io/privacy-policy/">https://liftoff.io/privacy-policy/</a></li>
 </ul>
 
-<h2>5. Why this data is processed</h2>
+<h2>5. In-app purchases</h2>
+<p>Some of our Games offer optional in-app purchases, for example coins, boosters, bundles or the removal of ads. You can play without buying anything.</p>
+<p>All purchases are made and paid through <strong>Google Play</strong>. You give your payment details to Google, not to us: we never receive or store your card number, bank details or any other payment method. When you make a purchase, these services handle information about it:</p>
+<ul>
+  <li><strong>Google Play</strong> processes the payment and keeps the order. In our Google Play Console, Google shows us order records: the order number, the product, the price and currency, the date and status of the order, and the buyer's country and, in some cases, state, city or postal code</li>
+  <li><strong>Unity In-App Purchasing</strong> — Unity Technologies, the software that connects some of our Games to Google Play's payment system. When you start, complete or cancel a purchase, it sends Unity the product, the price and the transaction details returned by Google Play, together with installation and session identifiers and device information such as model, operating system version and language. Unity may also derive your approximate location (country) from your IP address</li>
+  <li><strong>Google Analytics for Firebase</strong>, in Games that use it, records that a purchase was made, with the product, price, currency and quantity</li>
+</ul>
+<p>The Game also saves on your device what you have bought and the numbers of orders it has already delivered, so that you receive every purchase exactly once.</p>
+<p>You can see your orders, and ask for a refund, in your Google Play account. Google Play also lets you require verification, such as a password, before every purchase. You can read more here:</p>
+<ul>
+  <li>Google Privacy Policy — <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+  <li>Unity Game Player and App User Privacy Policy — <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">https://unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
+  <li>Google Play refunds — <a href="https://support.google.com/googleplay/answer/2479637">https://support.google.com/googleplay/answer/2479637</a></li>
+  <li>Purchase verification on Google Play — <a href="https://support.google.com/googleplay/answer/1626831">https://support.google.com/googleplay/answer/1626831</a></li>
+</ul>
+
+<h2>6. Why this data is processed</h2>
 <p>Advertising data is used to display ads inside the Game, to measure how those ads perform, to avoid showing you the same ad repeatedly, and to detect invalid or fraudulent activity. Advertising is what allows the Game to be free to download and play.</p>
 <p>Analytics data is used to understand how many people play, how often and for how long, which parts of a Game work well or need improving, and how the ads in a Game perform.</p>
-<p>Where the EU or UK GDPR applies, the legal basis for personalised advertising is your consent, which you give or refuse through the prompt described in Section 6. The legal basis for non-personalised advertising, ad measurement, fraud prevention and analytics is our legitimate interest in funding, operating and improving the Games.</p>
+<p>Purchase data is used to deliver what you bought, to avoid delivering it twice, to answer questions about orders and refunds, to prevent fraud, and to report our sales and meet our tax and accounting duties.</p>
+<p>Where the EU or UK GDPR applies, the legal basis for personalised advertising is your consent, which you give or refuse through the prompt described in Section 7. The legal basis for handling a purchase is the performance of our contract with you, and for keeping sales records, our legal obligations. The legal basis for non-personalised advertising, ad measurement, fraud prevention and analytics is our legitimate interest in funding, operating and improving the Games.</p>
 
-<h2>6. Your choices and your rights</h2>
+<h2>7. Your choices and your rights</h2>
 <ul>
   <li><strong>Consent in the EEA, UK and Switzerland.</strong> On first launch you are shown a consent prompt delivered through Google's User Messaging Platform, where you can accept or refuse personalised advertising. Where the Game provides a privacy option in its settings, you can change that choice at any time.</li>
   <li><strong>Advertising ID.</strong> You can reset or delete your Advertising ID, or turn off ad personalisation, on your device under <code>Settings &gt; Privacy &gt; Ads</code>. The exact path varies by manufacturer and Android version.</li>
   <li><strong>Analytics.</strong> Analytics data is tied to a random app-instance ID rather than to you. Clearing the Game's storage or reinstalling it starts a new ID.</li>
-  <li><strong>Access, correction and deletion.</strong> PLAYCRAFT holds no data that identifies you by name or contact details. If you would like analytics data about your device deleted, or have any other request, write to us at the address in Section 10 and we will help. Requests relating to data held by our advertising partners can also be made directly to Google, Unity or Liftoff through the contact routes in their policies linked above.</li>
+  <li><strong>Access, correction and deletion.</strong> PLAYCRAFT holds no data that identifies you by name or contact details. If you would like analytics data about your device deleted, or have any other request, write to us at the address in Section 11 and we will help. The same goes for purchase data that Unity processes for us: we will pass your request on. Requests relating to data held by our advertising partners can also be made directly to Google, Unity or Liftoff through the contact routes in their policies linked above.</li>
   <li><strong>California residents.</strong> PLAYCRAFT does not sell personal information for money. Our advertising partners may use your device's Advertising ID to show personalised ads, which California law (the CCPA and CPRA) can treat as "sharing" personal information. You can opt out at any time by turning off ad personalisation or deleting your Advertising ID as described above. Our advertising partners describe their own practices in their policies.</li>
 </ul>
 
-<h2>7. Children's privacy</h2>
-<p>Our Games are not directed at children under 13, and PLAYCRAFT does not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child has provided personal information through one of our Games, contact us at the address in Section 10 and we will act on it promptly.</p>
+<h2>8. Children's privacy</h2>
+<p>Our Games are not directed at children under 13, and PLAYCRAFT does not knowingly collect personal information from children under 13. If you are a parent or guardian and believe a child has provided personal information through one of our Games, contact us at the address in Section 11 and we will act on it promptly.</p>
 
-<h2>8. Data retention and security</h2>
-<p>PLAYCRAFT keeps no data that identifies you by name or contact details. Google Analytics for Firebase keeps event-level analytics data for the retention period set for our project, no longer than 14 months, after which only aggregated reports remain. Data collected by our advertising partners is kept according to the retention schedules set out in their own privacy policies.</p>
+<h2>9. Data retention and security</h2>
+<p>PLAYCRAFT keeps no data that identifies you by name or contact details. Google Analytics for Firebase keeps event-level analytics data for the retention period set for our project, no longer than 14 months, after which only aggregated reports remain. Google and Unity keep purchase data according to their own policies, and we keep sales records for as long as tax and accounting rules require. Data collected by our advertising partners is kept according to the retention schedules set out in their own privacy policies.</p>
 
-<h2>9. Changes to this policy</h2>
-<p>We may update this policy, for example if we add or replace an advertising or analytics partner. The current version is always published at this URL with a revised "Last updated" date. Material changes will be reflected here before they take effect. Continuing to play a Game after an update means you accept the revised policy.</p>
+<h2>10. Changes to this policy</h2>
+<p>We may update this policy, for example if we add or replace an advertising, analytics or purchase partner. The current version is always published at this URL with a revised "Last updated" date. Material changes will be reflected here before they take effect. Continuing to play a Game after an update means you accept the revised policy.</p>
 
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>PLAYCRAFT<br>
 Email: <a href="mailto:gamecraft001500@gmail.com">gamecraft001500@gmail.com</a></p>
 
